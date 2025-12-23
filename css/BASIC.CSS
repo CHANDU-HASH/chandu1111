@@ -1,0 +1,96 @@
+.div1{
+    
+    background-color: orange;
+    height:50px;
+    padding: 10px;
+}
+.div1 h1{
+    margin-left: 1200px;
+    font-size: 50px;
+    margin-top: 1px;
+}
+.div2 h1{
+    text-decoration: underline;        
+}
+.div2 h1:hover{
+    color: red;
+    cursor: pointer;
+    text-decoration:overline orange;
+}
+.div2 p{
+    font-size: 40px;
+}
+.div2 p:hover{
+    border: 2px solid orange;
+    background-color: orange;
+}
+.div3 span{
+    color: red;
+}
+.div4{
+    border: 2px solid orange;
+    background-color: orange;
+    width: 300px;
+    padding: 50px;
+    position:absolute;
+    left: 900px;
+}
+.div5{
+    position:absolute;
+    top: 1150px;
+}
+#e{
+   margin-top: 500px; 
+}
+.div6{
+    border: 2px solid orange;
+    background-color: orange;
+    width: 800px;
+    padding: 50px;
+    position:absolute;
+    left: 900px;
+}
+.div6 p{
+    color: white;
+}
+.div5 h2{
+    font-size: 50px;
+}
+.div6 b,strong,mark,sup,sub,em,i,del,ins{
+    font-size: 30px;
+}
+#d{
+    margin-top: 1800px;
+}
+.div8{
+    border: 2px solid orange;
+    background-color: orange;
+    width: 800px;
+    height: 200px;
+    padding: 50px;
+    position:absolute;
+    left: 900px;
+
+}
+#a{
+    margin-top: 400px;
+}
+.div10{
+    border: 2px solid orange;
+    background-color: orange;
+    width: 800px;
+    height: 200px;
+    padding: 50px;
+    position:absolute;
+    left: 900px;
+    font-size: 30px;
+
+}
+.div10 img{
+    height:70px;
+    width: 70px;
+    border-radius:80px;
+}
+#b{
+    margin-top: 400px;
+}
